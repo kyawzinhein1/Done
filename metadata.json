@@ -1,0 +1,6 @@
+{
+  "name": "Money Manager",
+  "description": "Personal Money Manager & Financial Tracker with Transactions, Budgeting, Analytics, Multi-currency, and Myanmar/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
